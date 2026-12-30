@@ -1,0 +1,29 @@
+Pulse for Windows 3.1.1 • Windows 11 x64
+
+Все функции бесплатны. Аккаунт не нужен.
+
+Распакуй папку целиком и запусти Pulse.exe. Права администратора не нужны.
+Щёлкни по часам, чтобы открыть панель. Правый клик открывает настройки.
+Остров скрыт из Alt+Tab. Найти его можно в трее рядом с системными часами.
+
+Ctrl + Alt + Пробел  — раскрыть или свернуть
+Ctrl + Alt + I       — запасное сочетание, если основное занято
+Ctrl + Alt + N       — идеи
+Ctrl + Alt + O       — плеер
+Ctrl + Alt + Q       — выход
+
+Сочетания меняются в настройках. Подсказка на значке в трее показывает
+действующую комбинацию. В полноэкранной игре защита прячет панель
+и временно отключает сочетания клавиш и сигналы.
+
+В «Ещё → Звуки» можно изменить громкость или отключить эффекты.
+Идеи и настройки хранятся в %LOCALAPPDATA%\PulseForWindows.
+Не отправляй эту папку другим людям.
+
+Релизы и инструкция — https://github.com/Danslav03/pulse-for-windows
+Про данные и проверку загрузки см. PRIVACY.md и SECURITY.md.
+
+English
+Extract the folder, run Pulse.exe and right-click the clock.
+Choose Остров → English. Hover over the tray icon for the active shortcut.
+All features are free. The application is unsigned.
